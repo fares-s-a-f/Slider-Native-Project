@@ -1,0 +1,47 @@
+.image-item {
+  position: relative;
+}
+
+.image-item .image-caption {
+  position: absolute;
+  bottom: 10%;
+  left: 10%;
+  background-color: #eee;
+  width: 80%;
+  text-align: center;
+  padding: 10px;
+}
+
+.light-container {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.523);
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.light-container .box-container {
+  width: 50%;
+  height: 80vh;
+  background-image: url(../images/portfolio-1.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.light-container .box-container i {
+  font-size: 30px;
+  margin: 15px;
+  cursor: pointer;
+}
+
+.light-container .box-container #closeSlideIcon {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
